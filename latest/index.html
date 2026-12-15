@@ -589,6 +589,7 @@ At the very least point <code>registry_address</code> and <code>registry_port</c
 <li>streaming_profile - enum option <code>[RTP_RAW, RTP_MPEG_TS, MXL]</code> specifying the streaming profile of senders and receivers (default is <code>RTP_RAW</code>)</li>
 <li>outside_port - allows users to configure the port used in the NMOS APIs which might be different than the server binding port when running inside a container due to port mappings</li>
 </ul>
+<p>IS-13 annotation updates are stored in the <code>annotations</code> object in <code>config.json</code> and restored on startup for each resource id.</p>
 <h2 id="working-with-mxl">Working with MXL</h2>
 <p>When specifically working with MXL as a transport the <code>streaming_profile</code> has to be set to <code>MXL</code>.</p>
 <p>On the first application run the configuration file in <code>/code/dist/server/config</code> will generate the following additional keys:</p>
@@ -614,6 +615,7 @@ At the very least point <code>registry_address</code> and <code>registry_port</c
 <li><a href="https://specs.amwa.tv/is-04">AMWA IS-04 NMOS Discovery and Registration</a></li>
 <li><a href="https://specs.amwa.tv/is-05">AMWA IS-05 NMOS Device Connection Management</a></li>
 <li><a href="https://specs.amwa.tv/is-12">AMWA IS-12 NMOS Control Protocol</a></li>
+<li><a href="https://specs.amwa.tv/is-13/">AMWA IS-13 NMOS Annotation</a></li>
 <li><a href="https://specs.amwa.tv/is-14/">AMWA IS-14 NMOS Device Configuration</a></li>
 <li><a href="https://specs.amwa.tv/ms-05-01">AMWA MS-05-01 NMOS Control Architecture</a></li>
 <li><a href="https://specs.amwa.tv/ms-05-02">AMWA MS-05-02 NMOS Control Framework</a></li>
